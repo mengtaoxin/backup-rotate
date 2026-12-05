@@ -1,9 +1,19 @@
-# backup-rotate
+# @mengtaoxin/backup-rotate
 
 Decide which dated backups to delete so the ones you keep follow a logarithmic curve: dense near today, sparse farther away.
 
+Published on [GitHub Packages](https://github.com/users/mengtaoxin/packages/npm/package/backup-rotate). Add this to your project `.npmrc`, then install:
+
+```ini
+@mengtaoxin:registry=https://npm.pkg.github.com
+```
+
+```bash
+npm install @mengtaoxin/backup-rotate
+```
+
 ```ts
-import { backupRotate } from 'backup-rotate'
+import { backupRotate } from '@mengtaoxin/backup-rotate'
 
 const deleted = backupRotate(
   new Set(['2026-10-29', '2026-10-30', '2026-10-31']),
